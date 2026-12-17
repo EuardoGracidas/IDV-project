@@ -81,8 +81,8 @@ The figures were produced in Python (pandas, NumPy, Matplotlib, SciPy, scikit-le
 
 ## Team 6
 
-- **Joao P. F. Secundo**
 - **Eduardo Gracidas Reyes**
+- **Joao P. F. Secundo**
 - **Abdullahi Abdulkabir**
 
 *Course: COMP 6934 – Introduction to Data Visualization (Prof. Karteek Popuri), Memorial University of Newfoundland.*
